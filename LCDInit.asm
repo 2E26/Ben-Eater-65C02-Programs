@@ -136,6 +136,7 @@ lcd_init:
     jsr     lcd_wait
     lda     #$00
     sta     ScreenPos
+    jsr     lcd_clear
     rts
 
 lcd_print:
